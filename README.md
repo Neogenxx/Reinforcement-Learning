@@ -1,27 +1,19 @@
 # Reinforcement Learning Lab
 
-This repository contains the experiments and lab work for **Reinforcement Learning** (BTech Sem 6).
+This repository contains the **Reinforcement Learning Lab** experiments and resources for the course.
 
-## Experiment 1: Probability & Tensor Foundations
+## Overview
 
-- **Notebook:** `LAB1/Expt1_Probability_Tensors_Student.ipynb`
-- **Lab Documents:** (PDFs stored locally, excluded via `.gitignore`)
+A collection of hands-on reinforcement learning experiments, implemented and explored by me.
 
-### Objective
-This experiment lays the mathematical and implementation groundwork for reinforcement learning by exploring:
+## Tech Stack
 
-- Probability distributions and sampling
-- Tensor operations and foundations used in RL algorithms
-
-These concepts form the basis for state spaces, action spaces, and neural network-based function approximators used in modern RL.
-
-### Tech Stack
 - **Python:** 3.14
 - **Reinforcement Learning:** `gymnasium`, `stable-baselines3`, `torch`
 - **Scientific Computing:** `numpy`, `scipy`, `matplotlib`
-- **Virtual Environment:** `.venv/`
+- **Environment:** Virtual environment via `.venv/`
 
-### Setup
+## Setup
 
 ```bash
 # Create and activate a virtual environment
@@ -33,19 +25,24 @@ source .venv/bin/activate    # Linux/Mac
 pip install matplotlib gymnasium stable-baselines3 torch numpy scipy
 ```
 
-### Running the Experiment
+## Running the Experiments
 
-Open and run the notebook:
-
-```
-LAB1/Expt1_Probability_Tensors_Student.ipynb
-```
-
-using Jupyter / Jupyter Lab:
+Open and run the Jupyter notebooks in the repository using:
 
 ```bash
 jupyter notebook
 ```
 
-### License
+## Repository Structure
+
+```
+.
+├── .gitignore        # Ignores .venv/, PDFs, text files, etc.
+├── README.md
+└── LAB1/             # Lab experiment files
+    └── *.ipynb       # Experiment notebooks
+```
+
+## License
+
 This is a lab repository for academic purposes.
